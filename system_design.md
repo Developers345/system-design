@@ -1,4 +1,3 @@
-```md
 # Scalability
 Scalability means **Scale + Availability**.
 
